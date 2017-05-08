@@ -1,3 +1,6 @@
+--Work in Progress--
+
+
 ## Perceptron
 > "The Navy revealed the embryo of an electronic computer today that it expects will be able to walk, talk, see, write, reproduce itself and be conscious of its existence." 
 >
@@ -6,7 +9,6 @@
 
 As one of the earliest forms of artificial neural networks, the perceptron uses a single layer to perform a linear, binary classification. By using an iterative optimization strategy, it minimizes a cost function on training data to find optimal values for its parameters consisting of one weight value for each input dimenionsion as well as a single bias value.
 
---Work in Progress--
 
 [comment]: <> (In its most basic form, the perceptron uses a heaviside activation function and performs a stochastic gradient descent to adapt to those training samples that are classified with the wrong label. )
 
